@@ -1,0 +1,103 @@
+# ─────────────────────────────────────────────────────────────────
+# SentinelShield .gitignore
+# ─────────────────────────────────────────────────────────────────
+
+# ── Python ───────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+MANIFEST
+
+# ── Virtual environments ─────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ── Runtime outputs — generated every scan, never committed ──────
+# Keep outputs/ directory structure (tracked via outputs/.gitkeep)
+# but ignore every file that lands inside it at runtime.
+outputs/*.csv
+outputs/*.txt
+outputs/*.json
+outputs/*.pdf
+outputs/*.log
+
+# ── Testing and coverage ─────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.coveragerc
+
+# ── Type checking ────────────────────────────────────────────────
+.mypy_cache/
+.pytype/
+.pyre/
+
+# ── IDE and editor files ─────────────────────────────────────────
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# ── Operating system files ───────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── Packaging ────────────────────────────────────────────────────
+*.whl
+*.tar.gz
+pip-wheel-metadata/
+share/python-wheels/
+
+# ── Jupyter / IPython ────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Secrets — never commit credentials or API keys ───────────────
+.env
+.env.*
+secrets.py
+config/local_settings.py
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment Variables
+.env
+
+# Output files
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

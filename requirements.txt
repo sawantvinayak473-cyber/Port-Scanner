@@ -1,0 +1,25 @@
+# ─────────────────────────────────────────────────────────────────
+# portscanner — Python dependencies
+#
+# Install all at once:
+#   pip install -r requirements.txt
+#
+# For PDF report support (optional):
+#   pip install fpdf2
+#
+# SYN and UDP scanning require Scapy raw-socket access:
+#   Linux / macOS : sudo python run_gui.py | sudo python run_cli.py
+#   Windows       : run as Administrator + install Npcap (npcap.com)
+# ─────────────────────────────────────────────────────────────────
+
+# Terminal colour output (cross-platform ANSI codes)
+colorama>=0.4.6
+
+# CSV and TXT report generation
+pandas>=2.0.0
+
+# Raw-packet crafting for SYN and UDP scans
+scapy>=2.5.0
+
+# PDF report generation (optional — scanner works without it)
+fpdf2>=2.7.0
